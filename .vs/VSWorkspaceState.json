@@ -1,0 +1,18 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MUSICNOW",
+    "\\MUSICNOW\\Views",
+    "\\MUSICNOW\\Views\\Shared",
+    "\\MusicSln",
+    "\\MusicSln\\MusicNow",
+    "\\MusicSln\\MusicNow\\Controllers",
+    "\\MusicSln\\MusicNow\\Models",
+    "\\MusicSln\\MusicNow\\Properties",
+    "\\MusicSln\\MusicNow\\Views",
+    "\\MusicSln\\MusicNow\\Views\\Home",
+    "\\MusicSln\\MusicNow\\Views\\Shared"
+  ],
+  "SelectedNode": "\\MUSICNOW\\Views\\Home\\Index.cshtml",
+  "PreviewInSolutionExplorer": false
+}

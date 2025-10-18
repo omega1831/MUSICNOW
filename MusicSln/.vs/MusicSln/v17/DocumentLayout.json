@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\views\\_viewimports1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\views\\_viewimports1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\musicnow.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\musicnow.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\views\\_viewstart1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\views\\_viewstart1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\global.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|c:\\users\\lyon1\\onedrive\\desktop\\thltw adv\\1\\thltw adv\\musicsln\\musicnow\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C57CAF0E-38C0-4C11-87DD-744E58D31679}|MusicNow\\MusicNow.csproj|solutionrelative:musicnow\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MusicNow",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\MusicNow.csproj",
+              "RelativeDocumentMoniker": "MusicNow\\MusicNow.csproj",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\MusicNow.csproj",
+              "RelativeToolTip": "MusicNow\\MusicNow.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-17T15:22:54.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MusicNow\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MusicNow\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:22:20.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "MusicNow\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "MusicNow\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-17T15:22:14.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MusicNow\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MusicNow\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-17T15:22:11.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "global.json",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\global.json",
+              "RelativeDocumentMoniker": "MusicNow\\global.json",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\global.json",
+              "RelativeToolTip": "MusicNow\\global.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T15:22:06.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\appsettings.json",
+              "RelativeDocumentMoniker": "MusicNow\\appsettings.json",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\appsettings.json",
+              "RelativeToolTip": "MusicNow\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T15:22:04.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MusicNow\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\appsettings.Development.json",
+              "RelativeToolTip": "MusicNow\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T15:22:02.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Program.cs",
+              "RelativeDocumentMoniker": "MusicNow\\Program.cs",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Program.cs",
+              "RelativeToolTip": "MusicNow\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T15:21:52.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "MusicNow\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Models\\Product.cs",
+              "RelativeToolTip": "MusicNow\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T04:14:17.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MusicNow\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MusicNow\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:09:03.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MusicNow\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MusicNow\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:08:57.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MusicNow\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MusicNow\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:08:54.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MusicNow\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MusicNow\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T04:08:06.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MusicNow\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MusicNow\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:07:31.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStart1.cshtml",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewStart1.cshtml",
+              "RelativeDocumentMoniker": "MusicNow\\Views\\_ViewStart1.cshtml",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewStart1.cshtml",
+              "RelativeToolTip": "MusicNow\\Views\\_ViewStart1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:07:12.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ViewImports1.cshtml",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewImports1.cshtml",
+              "RelativeDocumentMoniker": "MusicNow\\Views\\_ViewImports1.cshtml",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Views\\_ViewImports1.cshtml",
+              "RelativeToolTip": "MusicNow\\Views\\_ViewImports1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-20T04:06:13.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MusicNow\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\lyon1\\OneDrive\\Desktop\\THLTW ADV\\1\\THLTW ADV\\MusicSln\\MusicNow\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MusicNow\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T04:04:40.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
